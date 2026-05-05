@@ -1,2 +1,2 @@
 # numeromayor
-ejercicio de programacion
+ejercicio de programacion.
